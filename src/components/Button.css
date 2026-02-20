@@ -1,0 +1,35 @@
+button:disabled {
+    margin-top: 20px;
+    background-color: #45454582;
+    color: white;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    padding: 12px;
+    border-radius: 8px;
+    transition: 0.2s ease;
+}
+
+button limpar {
+    margin-top: 20px;
+    background-color: #0e3affad;
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    padding: 12px;
+    border-radius: 8px;
+    transition: 0.2s ease;
+}
+
+button {
+    margin-top: 20px;
+    background-color: #5a0effac;
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    padding: 12px;
+    border-radius: 8px;
+    transition: 0.2s ease;
+}
